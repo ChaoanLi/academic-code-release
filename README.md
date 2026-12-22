@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Unified into [`ChaoanLi/PaperArsenal`](https://github.com/ChaoanLi/PaperArsenal)** — `academic-code-release` has been superseded by **`code-release`** (Python/R reproducibility checks, paper-code hyperparameter parity, double-blind anonymization audits, and JASA `ACC_FORM` packaging) inside **[github.com/ChaoanLi/PaperArsenal](https://github.com/ChaoanLi/PaperArsenal)** · **[Interactive Showcase](https://chaoanli.com/PaperArsenal/)**.
+
 # academic-code-release
 
 A [Cursor Agent Skill](https://docs.cursor.com/agent/skills) for organizing a Python research codebase, checking its alignment with a paper, and preparing a documented GitHub code supplement.
